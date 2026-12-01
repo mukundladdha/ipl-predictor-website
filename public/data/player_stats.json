@@ -251,12 +251,12 @@
       "role": "bowler",
       "season_stats": null,
       "bowling_stats": {
-        "matches": 62,
-        "innings": 62,
-        "overs": 216.8,
-        "runs_conceded": 2007,
-        "wickets": 73,
-        "economy": 9.26
+        "matches": 52,
+        "innings": 52,
+        "overs": 177.8,
+        "runs_conceded": 1662,
+        "wickets": 60,
+        "economy": 9.35
       }
     }
   ],
@@ -464,11 +464,11 @@
         "name": "View match performance",
         "team": "RCB",
         "team_color": "#D4001A",
-        "wickets": 73,
-        "matches": 62,
-        "overs": 216.8,
-        "runs_conceded": 2007,
-        "economy": 9.26
+        "wickets": 60,
+        "matches": 52,
+        "overs": 177.8,
+        "runs_conceded": 1662,
+        "economy": 9.35
       }
     ]
   }
